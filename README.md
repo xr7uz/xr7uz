@@ -26,8 +26,6 @@ garage, heists, finances, map and crew in one place. Next.js. *Independent fan p
 
 **JacobConnect** — a team app for chat, meetings, calendar, tasks and files. Next.js, NestJS, Prisma, PostgreSQL. *Private beta.*
 
-**DONETZ GeräteKlar** — equipment lending & tracking with digital signatures and approvals. Next.js, NestJS, Prisma, PostgreSQL. *Private beta.*
-
 **XR7UZ Mail** — a self-hosted webmail client in my own design. React + Fastify, IMAP/SMTP.
 
 **XR7UZ Dash** — my founder dashboard: inquiries with reply templates, uptime & speed, privacy-friendly analytics,
